@@ -1,0 +1,15 @@
+{
+  "name": "@controleonline/ui-health",
+  "version": "0.0.1",
+  "author": "ControleOnline",
+  "description": "ControleOnline health UI: wearable, smart scale and Health Connect devices for the person profile",
+  "license": "MIT",
+  "main": "src/react/index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ControleOnline/ui-health"
+  },
+  "bugs": "",
+  "homepage": "https://www.controleonline.com/devs/plugins"
+}
